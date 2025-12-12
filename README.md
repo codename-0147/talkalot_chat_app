@@ -9,6 +9,13 @@ Features:
  - Document, image sharing
  - User profile customizing
 
+## Built with
+
+* [Flutter 3.38.4](https://flutter.dev/)
+* [Dart 3.10.3](https://dart.dev/)
+* [Firebase](https://firebase.google.com/)
+* [ZegoCloud](https://www.zegocloud.com/)
+
 ## Installation
 
 ### Creating a *Firebase project* for Android & IOS
