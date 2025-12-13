@@ -2,6 +2,8 @@
 
 This is a chat app for text & voice messaging and making audio & video calls to connect with people.
 
+[Check out my Flutter App on Product Hunt](https://www.producthunt.com/products/talkalot?utm_source=other&utm_medium=social)
+
 Features:
  - Sign up with email & password
  - Text & voice messaging
